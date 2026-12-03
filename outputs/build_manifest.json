@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T02:19:55+00:00",
+  "generated_at": "2026-12-03T07:12:03+00:00",
   "output_dir": "/home/runner/work/zero-carbon-park/zero-carbon-park/site",
-  "archive_records": 373,
+  "archive_records": 376,
   "reports": [
     {
       "type": "daily",
@@ -31,7 +31,7 @@
   "dashboard_counts": {
     "domestic_parks": 67,
     "international_cases": 12,
-    "archive_records": 373,
+    "archive_records": 376,
     "required_fields": 50,
     "technology_measures": 66,
     "standard_rules": 15,
